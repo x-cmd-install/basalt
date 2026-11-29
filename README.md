@@ -38,7 +38,7 @@ Total: **29,467** lines of code across **114** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,409 · **Forks**: 42 · **Open issues**: 134 · **Contributors**: 13
+- **Stars**: 1,408 · **Forks**: 42 · **Open issues**: 134 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **29,467** lines of code across **114** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 4 | 41 | 2 | 0 | 1 | 56 |
-| last60d | 2026-09-29 | 5 | 93 | 4 | 15 | 2 | 116 |
-| 90d | 2026-08-30 | 5 | 137 | 4 | 15 | 2 | 178 |
-| last180d | 2026-06-01 | 8 | 234 | 4 | 22 | 4 | 314 |
-| 360d | 2025-12-03 | 24 | 495 | 4 | 54 | 15 | 711 |
-| last720d | 2024-12-08 | 55 | 624 | 4 | 103 | 31 | 1405 |
+| 30d | 2026-10-30 | 4 | 40 | 2 | 0 | 1 | 44 |
+| last60d | 2026-09-30 | 5 | 92 | 4 | 15 | 2 | 108 |
+| 90d | 2026-08-31 | 5 | 135 | 4 | 15 | 2 | 167 |
+| last180d | 2026-06-02 | 8 | 234 | 4 | 22 | 4 | 308 |
+| 360d | 2025-12-04 | 24 | 493 | 4 | 54 | 15 | 685 |
+| last720d | 2024-12-09 | 55 | 624 | 4 | 103 | 31 | 1405 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for basalt lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:56:32Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:35:00Z._
