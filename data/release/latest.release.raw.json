@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5665345,
       "digest": "sha256:d42f5627691fa7196d9156672215508f7246ccc9b4f7c7573375e62748593f3d",
-      "download_count": 116,
+      "download_count": 123,
       "created_at": "2026-11-24T22:58:33Z",
       "updated_at": "2026-11-24T22:58:33Z",
       "browser_download_url": "https://github.com/erikjuhani/basalt/releases/download/basalt/v0.14.0/basalt-0.14.0-aarch64-apple-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6159726,
       "digest": "sha256:45a83195feec0d4c596778f1deaa2520fdaf7dc9c1586662ea495d6b6ca45a16",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-24T22:58:33Z",
       "updated_at": "2026-11-24T22:58:34Z",
       "browser_download_url": "https://github.com/erikjuhani/basalt/releases/download/basalt/v0.14.0/basalt-0.14.0-aarch64-unknown-linux-musl.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 114,
       "digest": "sha256:11cb6b5d3ded04f9318814c61d558e8c800d15f849f72090ea29df7a24a7cef2",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-24T22:58:34Z",
       "updated_at": "2026-11-24T22:58:34Z",
       "browser_download_url": "https://github.com/erikjuhani/basalt/releases/download/basalt/v0.14.0/basalt-0.14.0-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 5448045,
       "digest": "sha256:25c864c7fc1f1f03d23824f530d9d9b52f7c3371f1dbf5d5fe9bf1a8d16db852",
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2026-11-24T22:58:34Z",
       "updated_at": "2026-11-24T22:58:35Z",
       "browser_download_url": "https://github.com/erikjuhani/basalt/releases/download/basalt/v0.14.0/basalt-0.14.0-x86_64-pc-windows-msvc.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 6457225,
       "digest": "sha256:5843943b4e904bca6d15fac3dab4bb92501063793b0735a6edc82738d2f1aebb",
-      "download_count": 170,
+      "download_count": 175,
       "created_at": "2026-11-24T22:58:35Z",
       "updated_at": "2026-11-24T22:58:36Z",
       "browser_download_url": "https://github.com/erikjuhani/basalt/releases/download/basalt/v0.14.0/basalt-0.14.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:750c4319d4c121bffaf779c7bf5770e648d5030e61db62521293694b571c1a68",
-      "download_count": 20,
+      "download_count": 22,
       "created_at": "2026-11-24T22:58:35Z",
       "updated_at": "2026-11-24T22:58:35Z",
       "browser_download_url": "https://github.com/erikjuhani/basalt/releases/download/basalt/v0.14.0/basalt-0.14.0-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 6676868,
       "digest": "sha256:fd81345c19179ba27c781aa2c78aa66d58ed7eb17afbb5fec334d00913f4a33a",
-      "download_count": 46,
+      "download_count": 49,
       "created_at": "2026-11-24T22:58:36Z",
       "updated_at": "2026-11-24T22:58:36Z",
       "browser_download_url": "https://github.com/erikjuhani/basalt/releases/download/basalt/v0.14.0/basalt-0.14.0-x86_64-unknown-linux-musl.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:0a248e1eec44eaa1c3bfe5b973adf41166e9526d7924ca607c1860334e103d1a",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-11-24T22:58:36Z",
       "updated_at": "2026-11-24T22:58:36Z",
       "browser_download_url": "https://github.com/erikjuhani/basalt/releases/download/basalt/v0.14.0/basalt-0.14.0-x86_64-unknown-linux-musl.tar.gz.sha256"
