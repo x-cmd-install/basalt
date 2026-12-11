@@ -48,12 +48,12 @@ Total: **29,997** lines of code across **114** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 4 | 29 | 0 | 0 | 0 | 36 |
-| last60d | 2026-10-11 | 4 | 87 | 3 | 14 | 1 | 114 |
-| 90d | 2026-09-11 | 5 | 131 | 3 | 16 | 1 | 171 |
-| last180d | 2026-06-13 | 8 | 235 | 3 | 22 | 3 | 316 |
-| 360d | 2025-12-15 | 21 | 475 | 3 | 53 | 11 | 686 |
-| last720d | 2024-12-20 | 55 | 631 | 3 | 106 | 28 | 1425 |
+| 30d | 2026-11-11 | 4 | 27 | 0 | 0 | 0 | 36 |
+| last60d | 2026-10-12 | 4 | 85 | 3 | 14 | 1 | 114 |
+| 90d | 2026-09-12 | 5 | 130 | 3 | 16 | 1 | 171 |
+| last180d | 2026-06-14 | 8 | 235 | 3 | 22 | 3 | 316 |
+| 360d | 2025-12-16 | 21 | 473 | 3 | 53 | 11 | 686 |
+| last720d | 2024-12-21 | 55 | 631 | 3 | 106 | 28 | 1425 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for basalt lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:43:10Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:25:29Z._
