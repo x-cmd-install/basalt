@@ -14,11 +14,11 @@ x install basalt
 
 ## Code insight
 
-Total: **30,388** lines of code across **116** files in the top 5 languages.
+Total: **30,666** lines of code across **116** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 27,615 | 478 | 3,462 | 73 |
+| Rust | 27,893 | 476 | 3,513 | 73 |
 | Toml | 1,229 | 176 | 161 | 26 |
 | Sass | 718 | 16 | 45 | 5 |
 | Html | 338 | 0 | 18 | 11 |
@@ -33,7 +33,7 @@ Total: **30,388** lines of code across **116** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-11-24)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 - **Assets in release**: 20
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **30,388** lines of code across **116** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 634 · **Open PRs**: 3 · **Closed issues**: 106 · **Open issues**: 28 · **Commits**: 1439
+- **Releases**: 55 · **Merged PRs**: 638 · **Open PRs**: 3 · **Closed issues**: 106 · **Open issues**: 28 · **Commits**: 1452
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 4 | 21 | 0 | 0 | 0 | 36 |
-| last60d | 2026-10-17 | 4 | 76 | 3 | 9 | 1 | 103 |
-| 90d | 2026-09-17 | 5 | 122 | 3 | 16 | 1 | 163 |
-| last180d | 2026-06-19 | 8 | 235 | 3 | 22 | 3 | 322 |
-| 360d | 2025-12-21 | 21 | 469 | 3 | 53 | 11 | 679 |
-| last720d | 2024-12-26 | 55 | 634 | 3 | 106 | 28 | 1439 |
+| 30d | 2026-11-17 | 4 | 25 | 0 | 0 | 0 | 45 |
+| last60d | 2026-10-18 | 4 | 78 | 3 | 9 | 1 | 112 |
+| 90d | 2026-09-18 | 5 | 125 | 3 | 16 | 1 | 172 |
+| last180d | 2026-06-20 | 8 | 239 | 3 | 22 | 3 | 331 |
+| 360d | 2025-12-22 | 19 | 471 | 3 | 53 | 11 | 688 |
+| last720d | 2024-12-27 | 55 | 638 | 3 | 106 | 28 | 1452 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for basalt lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:59:45Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:39:36Z._
