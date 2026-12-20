@@ -14,12 +14,12 @@ x install basalt
 
 ## Code insight
 
-Total: **30,814** lines of code across **116** files in the top 5 languages.
+Total: **30,859** lines of code across **116** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 28,041 | 476 | 3,539 | 73 |
-| Toml | 1,229 | 176 | 161 | 26 |
+| Rust | 28,088 | 478 | 3,549 | 73 |
+| Toml | 1,227 | 172 | 160 | 26 |
 | Sass | 718 | 16 | 45 | 5 |
 | Html | 338 | 0 | 18 | 11 |
 | JavaScript | 209 | 7 | 22 | 1 |
@@ -33,27 +33,27 @@ Total: **30,814** lines of code across **116** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-11-24)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 1,429 · **Forks**: 43 · **Open issues**: 134 · **Contributors**: 13
+- **Stars**: 1,427 · **Forks**: 43 · **Open issues**: 134 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 641 · **Open PRs**: 5 · **Closed issues**: 106 · **Open issues**: 28 · **Commits**: 1459
+- **Releases**: 55 · **Merged PRs**: 646 · **Open PRs**: 5 · **Closed issues**: 107 · **Open issues**: 27 · **Commits**: 1474
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 4 | 27 | 2 | 0 | 0 | 49 |
-| last60d | 2026-10-20 | 4 | 75 | 5 | 9 | 1 | 116 |
-| 90d | 2026-09-20 | 5 | 123 | 5 | 16 | 1 | 176 |
-| last180d | 2026-06-22 | 7 | 238 | 5 | 22 | 3 | 335 |
-| 360d | 2025-12-24 | 19 | 472 | 5 | 53 | 11 | 692 |
-| last720d | 2024-12-29 | 55 | 641 | 5 | 106 | 28 | 1459 |
+| 30d | 2026-11-20 | 4 | 32 | 2 | 0 | 0 | 44 |
+| last60d | 2026-10-21 | 4 | 80 | 4 | 10 | 0 | 106 |
+| 90d | 2026-09-21 | 5 | 126 | 5 | 17 | 0 | 166 |
+| last180d | 2026-06-23 | 7 | 241 | 5 | 23 | 2 | 329 |
+| 360d | 2025-12-25 | 19 | 476 | 5 | 54 | 10 | 690 |
+| last720d | 2024-12-30 | 55 | 646 | 5 | 107 | 27 | 1474 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for basalt lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:05:53Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:55:56Z._
