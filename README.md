@@ -33,27 +33,27 @@ Total: **30,985** lines of code across **117** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-11-24)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 1,433 · **Forks**: 43 · **Open issues**: 134 · **Contributors**: 13
+- **Stars**: 1,434 · **Forks**: 43 · **Open issues**: 134 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 653 · **Open PRs**: 5 · **Closed issues**: 108 · **Open issues**: 26 · **Commits**: 1498
+- **Releases**: 55 · **Merged PRs**: 654 · **Open PRs**: 6 · **Closed issues**: 108 · **Open issues**: 26 · **Commits**: 1500
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 4 | 35 | 2 | 0 | 0 | 62 |
-| last60d | 2026-10-23 | 4 | 87 | 4 | 10 | 0 | 124 |
-| 90d | 2026-09-23 | 5 | 130 | 5 | 17 | 0 | 184 |
-| last180d | 2026-06-25 | 7 | 248 | 5 | 23 | 2 | 347 |
-| 360d | 2025-12-27 | 18 | 478 | 5 | 55 | 9 | 708 |
-| last720d | 2025-01-01 | 55 | 653 | 5 | 108 | 26 | 1498 |
+| 30d | 2026-11-23 | 4 | 32 | 3 | 0 | 0 | 63 |
+| last60d | 2026-10-24 | 4 | 88 | 5 | 10 | 0 | 125 |
+| 90d | 2026-09-24 | 5 | 130 | 6 | 17 | 0 | 185 |
+| last180d | 2026-06-26 | 7 | 249 | 6 | 23 | 2 | 348 |
+| 360d | 2025-12-28 | 18 | 478 | 6 | 55 | 9 | 709 |
+| last720d | 2025-01-02 | 55 | 654 | 6 | 108 | 26 | 1500 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for basalt lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:45:41Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:06:16Z._
