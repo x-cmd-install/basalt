@@ -4,7 +4,7 @@
   visiblename: basalt
   version: 0.13.0
   origversion: 0.13.0-1
-  status: newest
+  status: outdated
   summary: A TUI Application to manage Obsidian notes
   maintainers:
     - danicatgames@aur
@@ -14,8 +14,8 @@
   srcname: basalt-bin
   binname: basalt-bin
   visiblename: basalt-bin
-  version: 0.13.0
-  origversion: 0.13.0-1
+  version: 0.14.0
+  origversion: 0.14.0-1
   status: newest
   summary: TUI Application to manage Obsidian vaults and notes directly from the terminal
   maintainers:
@@ -25,7 +25,7 @@
 - repo: crates_io
   srcname: basalt-tui
   visiblename: basalt-tui
-  version: 0.13.0
+  version: 0.14.0
   origversion: null
   status: newest
   summary: Basalt TUI application for Obsidian notes.
@@ -51,14 +51,49 @@
     - faukah@github
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: basalt
+  visiblename: basalt
+  version: 0.13.0
+  origversion: null
+  status: outdated
+  summary: TUI Application to manage Obsidian notes directly from the terminal
+  maintainers:
+    - faukah@github
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: basalt
   visiblename: basalt
   version: 0.13.0
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI Application to manage Obsidian notes directly from the terminal
   maintainers:
     - faukah@github
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: basalt
+  binname: basalt
+  visiblename: basalt
+  version: 0.13.0
+  origversion: 0.13.0-1
+  status: outdated
+  summary: A TUI Application to manage Obsidian notes
+  maintainers:
+    - danicatgames@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: basalt-bin
+  binname: basalt-bin
+  visiblename: basalt-bin
+  version: 0.14.0
+  origversion: 0.14.0-1
+  status: newest
+  summary: TUI Application to manage Obsidian vaults and notes directly from the terminal
+  maintainers:
+    - aik2@aur
   licenses:
     - MIT
